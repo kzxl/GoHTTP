@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Moved & Archived**: This repository has been consolidated into **[kzxl/ZeroGo](https://github.com/kzxl/ZeroGo)** (MIT License, 0 external dependencies) as part of the **[ZeroUniverse](https://github.com/kzxl/ZeroUniverse)** ecosystem.
+>
+> - **New import path(s)**: `github.com/kzxl/ZeroGo/httpclient`
+> - **Migration**: Replace `github.com/kzxl/gohttp` with `github.com/kzxl/ZeroGo` packages.
+> - This repository is archived and read-only. All ongoing development continues in [`kzxl/ZeroGo`](https://github.com/kzxl/ZeroGo).
+
+---
 # 🌐 GoHTTP — Fluent HTTP Client for Go
 
 > **Chainable API, middleware support, built-in retry — zero dependencies.**
